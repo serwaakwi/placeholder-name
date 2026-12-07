@@ -106,7 +106,7 @@ fig.write_html("my_map.html", include_plotlyjs="cdn")
 <script src="assets/pyodide-snippet.js"></script>
 
 
-```
+
 
 - `rows="9"` sets how many lines tall the code box is.
 - You can have several snippets on one page, but include the `<script>` line only **once**, after the last snippet.
@@ -123,7 +123,7 @@ This site includes [JupyterLite](https://jupyterlite.readthedocs.io/), a version
 
 Or try it right here, as an iFrame embedded in this page:
 
-<iframe src="notebook/notebooks/index.html?path=week10.ipynb" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
+<iframe src="notebook/my_map.html" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
 
 *(The embedded notebook only appears on the published site, not when viewing this file on GitHub.com.)*
 
