@@ -56,11 +56,6 @@ Paste this HTML into any Markdown page and replace the code inside the `<textare
 ``````html
 <div class="pyodide-snippet">
 <textarea rows="9" spellcheck="false" style="width: 100%; font-family: monospace;">
-import json
-
-import pandas as pd
-import plotly.express as px
-import plotly.graph_objects as go
 
 with open("FRESH_Food_Stores_Zoning_Boundaries.geojson", "r", encoding="utf-8") as file:
     district_shapes = json.load(file)
