@@ -143,7 +143,6 @@ Three pieces make this work:
    ```markdown
    [Open my notebook](notebook/notebooks/index.html?path=YOUR-NOTEBOOK.ipynb)
    ```
-
    To embed it in a page instead, paste this HTML into your Markdown file:
    
    <iframe src="notebook/notebooks/index.html?path=actualmap.ipynb" width="100%" height="600"></iframe>
