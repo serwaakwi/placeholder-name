@@ -53,7 +53,7 @@ print(angry("hello world"))
 
 Paste this HTML into any Markdown page and replace the code inside the `<textarea>`:
 
-``````html
+
 <div class="pyodide-snippet">
 <textarea rows="9" spellcheck="false" style="width: 100%; font-family: monospace;">
 
@@ -104,7 +104,7 @@ fig.write_html("my_map.html", include_plotlyjs="cdn")
 <pre></pre>
 </div>
 <script src="assets/pyodide-snippet.js"></script>
-```
+
 
 ```
 
