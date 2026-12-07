@@ -145,10 +145,8 @@ Three pieces make this work:
    ```
 
    To embed it in a page instead, paste this HTML into your Markdown file:
-
-   ```html
-   <iframe src="notebook/notebooks/index.html?path=YOUR-NOTEBOOK.ipynb" width="100%" height="600"></iframe>
-   ```
+   
+   <iframe src="notebook/notebooks/index.html?path=actualmap.ipynb" width="100%" height="600"></iframe>
 
 3. Commit and push. The **Actions** tab on GitHub will show the build process.
 
