@@ -123,7 +123,7 @@ This site includes [JupyterLite](https://jupyterlite.readthedocs.io/), a version
 
 Or try it right here, as an iFrame embedded in this page:
 
-<iframe src="notebook/my_map.html" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
+<iframe src="http://localhost:8888/lab/tree/notebook/my_map.html" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
 
 *(The embedded notebook only appears on the published site, not when viewing this file on GitHub.com.)*
 
