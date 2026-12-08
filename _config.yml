@@ -18,6 +18,6 @@ titles_from_headings:
 # To switch, add a # in front of the current theme and remove the # from another.
 # theme: minima
 # theme: jekyll-theme-minimal
-# theme: jekyll-theme-dinky
+theme: jekyll-theme-dinky
 # theme: jekyll-theme-tactile
-theme: jekyll-theme-slate
+# theme: jekyll-theme-slate
