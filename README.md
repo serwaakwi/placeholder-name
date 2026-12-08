@@ -5,4 +5,4 @@ My project compares community garden locations with FRESH Food Zones. A majority
 
 <iframe src="notebook/notebooks/index.html?path=actualmap.ipynb" width="100%" height="600"></iframe>
 
-<iframe src="notebook/notebooks/index.html?path=my_map.html" width="100%" height="600"></iframe>
+<iframe src="https://d8d0d27c-880e-4e81-99ed-e13789b5fc15.plotly.app" width="100%" height="600"></iframe>
