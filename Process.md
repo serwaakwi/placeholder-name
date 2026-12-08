@@ -18,14 +18,71 @@ print(indexes)
 
 ```
 
-Because the number was small, I found the indexes for each typo and replaced them with the proper address. I now had over 500, and needed to reach the 600+ found on Growers Ground. Despite their map being an open street map like the nominatim apis I was querying, many of the names not already in my list were unable to be located. 
+Because the number was small, I found the indexes for each typo and replaced them with the proper address. 
 
-I referred to the geocode function again, this time making sure to include the reverse geocodes to ensure the output matched the data set it was joining.
+```python
+for i, index in enumerate(indexes):
+    print(f"{i}. {index} - {community_garden_data["location"][index]}")
+
+for index in indexes[17:]:
+    print(f"{index}: {results_list[index]}")
+    newquery = f"{input("new query:")}, New York City"
+    results_list[index] = geocode(newquery)
+    print(results_list[index])
+```
+
+I now had over 500 items in my dataset, and wanted to reach the 600+ found on Growers Ground. Despite their map being an open street map like the nominatim apis I was querying, many of the names not already in my list were unable to be located. 
+
+
+I referred to the geocode function again, this time making sure to include the reverse geocodes to ensure the output matched the data set it was joining. (I still have a ways to go with this one)
+
+```python
+def geocode(query):
+    """Look up a place name or address. Return a dictionary with its coordinates, or None."""
+    params = {"q": query, "format": "jsonv2", "addressdetails": 1, "hierarchy": 1, "limit": 1}
+    response = requests.get(url, params=params, headers=headers)
+    
+
+    time.sleep(1)                  # be polite: no more than one request per second
+
+    if not response.ok:            # for example, a 403 or 429 error
+        print("request failed:", response.status_code, "for", query)
+        return None
+
+    results = response.json()
+    
+    if len(results) == 0:
+        print("no match for:", query)
+        nomatch.append(query)
+        return None
+      
+    place = results[0]
+
+    reverse_params = {"lat": place["lat"], "lon": place["lon"], "format": "jsonv2"}
+    rev_response = requests.get("https://nominatim.openstreetmap.org/reverse", params=reverse_params, headers=headers)
+    results2 = rev_response.json()
+    addresselmnts = results2["display_name"].split(",")
+    address = addresselmnts[0] + addresselmnts[1]
+
+    return {
+        #"allinfo": results2,
+        "query": query,
+        "name": place["name"],
+        "location": address, 
+        "managed_by": "",
+        "lifetime": "",
+        "about": place["addresstype"],
+        "lat": float(place["lat"]),
+        "lon": float(place["lon"]),
+    }
+```
 
 ### Still to be done:
-The visual narrative is there, but if I were to spend more time on this I’d look for years founded. A number of gardens on the Wiki are not active anymore, and some are newer than 
+The visual narrative is there, but if I were to spend more time on this I’d look for years founded. A number of gardens on the Wiki are not active anymore, and some are newer than the rest. I would, ideally, color the markers based on whether or not it were still active.
+
+I am also curious as to what kinds of supermarkets came from this -- just anecdotally, many in Crown Heights lamented the closing of the Western Beef on Empire Boulevard, which was replaced with a Food Bazaar. Some grocery stores have worse produce, some are still expensive. 
 
 
 ---
 
-Previous: [← About the Project](about.md)
+Previous: [← Home](README.md)

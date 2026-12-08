@@ -55,3 +55,9 @@ fig.write_html("my_map.html", include_plotlyjs="cdn")
 </div>
 <script src="assets/pyodide-snippet.js"></script>
 ```
+    #housenum = results2["address"]["house_number"]
+   # road = results2["address"]["road"]
+   # if housenum is None:
+   #     address = road
+    #else:
+     #   address = f"{housenum} {road}"
