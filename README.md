@@ -3,4 +3,4 @@
 My project compares community garden locations with FRESH Food Zones. A majority of this data was collected using NYC Open Data, but the final community garden list utilized Wikipedia and existing open-source maps. 
 
 
-<iframe src="http://localhost:8888/lab/tree/notebook/my_map.html" width="100%" height="600"></iframe>
+<iframe src="https://ec12ad04-15fd-4c56-896a-34097dd5f075.plotly.app" width="100%" height="600"></iframe>
