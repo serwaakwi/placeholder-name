@@ -80,7 +80,7 @@ def geocode(query):
 ### Still to be done:
 The visual narrative is there, but if I were to spend more time on this I’d look for years founded. A number of gardens on the Wiki are not active anymore, and some are newer than the rest. I would, ideally, color the markers based on whether or not it were still active.
 
-I am also curious as to what kinds of supermarkets came from this -- just anecdotally, many in Crown Heights lamented the closing of the Western Beef on Empire Boulevard, which was replaced with a Food Bazaar. Some grocery stores have worse produce, some are still expensive. 
+I am also curious as to what kinds of supermarkets came from this. Given that the FRESH program appeals to business owners and developers, there could be a number of ways in which people are negatively or positively impacted by the program. If I were to further my research, I would conduct a statistical survey of food accessibility through analysis of food a
 
 
 ---
